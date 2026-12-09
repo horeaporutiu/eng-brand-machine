@@ -185,23 +185,23 @@
 
 <header>
   <h1>🚀 Eng Brand Machine</h1>
-  <p class="subtitle">Real-time engineering trends from 33 sources · 345 articles · December 09, 2026 at 03:17</p>
+  <p class="subtitle">Real-time engineering trends from 33 sources · 349 articles · December 09, 2026 at 20:00</p>
   <span class="miro-badge">✦ Miro Developer Brand Intelligence</span>
 </header>
 
 <div class="stats-bar">
-  <div class="stat"><div class="num">345</div><div class="label">Articles Analyzed</div></div>
+  <div class="stat"><div class="num">349</div><div class="label">Articles Analyzed</div></div>
   <div class="stat"><div class="num">33</div><div class="label">Live Sources</div></div>
   <div class="stat"><div class="num">12</div><div class="label">Topics Tracked</div></div>
   <div class="stat"><div class="num">🤖 AI / ML</div><div class="label">Hottest Topic</div></div>
-  <div class="stat"><div class="num">204</div><div class="label">Articles on #1 Topic</div></div>
+  <div class="stat"><div class="num">199</div><div class="label">Articles on #1 Topic</div></div>
 </div>
 
 <main>
 
   <div class="recs-section">
     <h2>✦ Top 5 Content Recommendations for Miro&apos;s Developer Brand</h2>
-    <p class="recs-intro">Generated from 345 articles across 33 sources — each recommendation is anchored to what engineers are actually reading today.</p>
+    <p class="recs-intro">Generated from 349 articles across 33 sources — each recommendation is anchored to what engineers are actually reading today.</p>
     <div class="recs-grid">
       
         <div class="rec-card">
@@ -214,7 +214,7 @@
             <span class="rec-format">📄 Blog Post + Free Template</span>
             <span class="rec-cta">Download the AI Architecture Template →</span>
           </div>
-          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything</li><li>xikhar/pixelcore — An Agent Skill for making pixel art games and animations</li></ul></div>
+          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything</li><li>RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.</li></ul></div>
           <button class="view-draft-btn" onclick="toggleDraft(this)">📝 View Full Post Draft ↓</button>
           <div class="post-draft">
             <div class="post-hero">
@@ -262,7 +262,7 @@
             <span class="rec-format">📄 Blog Post + Template</span>
             <span class="rec-cta">See the Frontend Architecture Template →</span>
           </div>
-          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>These are the gifts developers will actually want</li><li>Meta Is Contributing Velox to the Linux Foundation</li></ul></div>
+          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>Meta Is Contributing Velox to the Linux Foundation</li><li>Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon</li></ul></div>
           <button class="view-draft-btn" onclick="toggleDraft(this)">📝 View Full Post Draft ↓</button>
           <div class="post-draft">
             <div class="post-hero">
@@ -301,6 +301,53 @@
         </div>
         <div class="rec-card">
           <div class="rec-num">#3</div>
+          <div class="rec-topic">☁️ Cloud / Infra</div>
+          <div class="rec-title">Kubernetes Architecture Diagrams That Actually Stay Up to Date</div>
+          <div class="rec-desc">Most K8s architecture docs go stale in days. This post shows how platform teams use Miro&#x27;s live embed + diagram features to keep cluster topology, service maps, and resource flows always current.</div>
+          <div class="rec-demo"><strong>🎬 Demo:</strong> An interactive Miro board with K8s namespace layout, pod communication, and HPA configs. Arrows update with sticky note annotations from the on-call engineer.</div>
+          <div class="rec-meta">
+            <span class="rec-format">📄 Tutorial + Template</span>
+            <span class="rec-cta">Grab the K8s Miro Template →</span>
+          </div>
+          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>HashiCorp has identified unauthorized access to HCP Terraform</li><li>Solving the K8s-1M Problem</li></ul></div>
+          <button class="view-draft-btn" onclick="toggleDraft(this)">📝 View Full Post Draft ↓</button>
+          <div class="post-draft">
+            <div class="post-hero">
+              <div class="post-hero-label">🎨 Hero Image Prompt (Midjourney / DALL-E)</div>
+              <div class="post-hero-prompt">Kubernetes cluster architecture diagram with glowing nodes representing pods, services, ingress, and namespaces, floating in a dark space environment, connected by illuminated network paths, technical illustration, teal and blue palette</div>
+            </div>
+            <div class="post-tags"><span class="post-tag">#kubernetes</span><span class="post-tag">#cloud</span><span class="post-tag">#infrastructure</span><span class="post-tag">#k8s</span><span class="post-tag">#miro-templates</span><span class="post-tag">#platform-engineering</span></div>
+            <div class="post-meta-bar">⏱ 5 min read &nbsp;·&nbsp; 🔍 Keep Kubernetes architecture diagrams accurate and up-to-date with Miro — live annotations, team collaboration, and always-current cluster topology.</div>
+            <div class="post-body">
+<p>Kubernetes documentation has a half-life measured in sprint cycles. You update the architecture diagram, merge the PR, and by the time the next on-call rotation starts, three new services have been added, a namespace was restructured, and the HPA configs everyone agreed on last quarter have been quietly changed. The diagram in your wiki is now a liability, not an asset.</p>
+
+<h2>Why Static K8s Docs Always Go Stale</h2>
+<p>The root cause is a mismatch between how Kubernetes moves and how documentation tools work. Wikis and Confluence are document stores — they're great for stable reference material, terrible for representing infrastructure that changes daily. When the cost of updating a diagram is high (find the tool, open the file, re-export, re-upload, update the link), people stop updating it. That's not a discipline problem; it's a tooling problem.</p>
+<p>Additionally, K8s architecture involves multiple stakeholder perspectives simultaneously: cluster topology matters to SREs, service communication maps matter to backend engineers, and resource quota summaries matter to platform teams. No single static diagram serves all three audiences.</p>
+
+<h2>The Miro Framework: Living K8s Architecture in 4 Layers</h2>
+<ol>
+  <li><strong>Layer 1 — Cluster topology.</strong> One frame per cluster (production, staging, dev). Show namespaces as swim lanes, node groups as colored regions. Sticky notes carry current node counts and instance types.</li>
+  <li><strong>Layer 2 — Service communication map.</strong> Draw your services, their ports, and the protocols between them. Color edges by traffic type: internal gRPC, external HTTP, async event streams. Link each service to its Helm chart.</li>
+  <li><strong>Layer 3 — HPA and resource configs.</strong> A simple table frame per namespace: service name, CPU request/limit, memory request/limit, current HPA min/max. Update it in the Miro board, then copy to your YAML. One source of truth.</li>
+  <li><strong>Layer 4 — On-call annotations.</strong> During incidents, on-call engineers drop timestamped sticky notes directly on the affected component. After the post-mortem, those notes become permanent annotations — institutional memory baked into the diagram.</li>
+</ol>
+
+<div class="image-callout">
+  <strong>🎨 Mid-Post Image Suggestion</strong><br>
+  <em>AI prompt:</em> "Kubernetes namespace swim lane layout showing pods, services, ingress controllers and config maps as glowing icons, dark terminal background with teal highlights, real-time annotation sticky notes overlaid on affected components"
+</div>
+
+<h2>Team Adoption: The Friday Update Ritual</h2>
+<p>The platform teams who stick with this approach all share one habit: a recurring 15-minute calendar block every Friday afternoon titled "Update the K8s board." It's not a meeting — it's a solo ritual. The engineer who touched the cluster that week spends 15 minutes reflecting changes in Miro. After three sprints, the board becomes the team's most-visited resource, displacing the wiki entirely.</p>
+<p>Pair this with a Miro board link in your runbook template, and every incident starts with a visual overview of the affected system — not a frantic search for documentation that may or may not be accurate.</p>
+<p>Platform teams spend too much time answering "how does our infrastructure work?" questions. <em>Grab the Kubernetes Architecture Template and let the diagram answer for you.</em></p>
+</div>
+            <button class="copy-draft-btn" onclick="copyDraft(this)">📋 Copy Draft to Clipboard</button>
+          </div>
+        </div>
+        <div class="rec-card">
+          <div class="rec-num">#4</div>
           <div class="rec-topic">🦀 Languages</div>
           <div class="rec-title">Rust Ownership &amp; Borrowing, Visualized: Teaching Hard Concepts with Miro</div>
           <div class="rec-desc">How developer advocates and educators use Miro to turn notoriously complex language concepts (ownership, lifetimes, async) into interactive visual explainers that engineers actually bookmark.</div>
@@ -348,53 +395,6 @@
           </div>
         </div>
         <div class="rec-card">
-          <div class="rec-num">#4</div>
-          <div class="rec-topic">☁️ Cloud / Infra</div>
-          <div class="rec-title">Kubernetes Architecture Diagrams That Actually Stay Up to Date</div>
-          <div class="rec-desc">Most K8s architecture docs go stale in days. This post shows how platform teams use Miro&#x27;s live embed + diagram features to keep cluster topology, service maps, and resource flows always current.</div>
-          <div class="rec-demo"><strong>🎬 Demo:</strong> An interactive Miro board with K8s namespace layout, pod communication, and HPA configs. Arrows update with sticky note annotations from the on-call engineer.</div>
-          <div class="rec-meta">
-            <span class="rec-format">📄 Tutorial + Template</span>
-            <span class="rec-cta">Grab the K8s Miro Template →</span>
-          </div>
-          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>Every infra tool eventually hosts a Minecraft server</li><li>Hashing an open file in Rust without /dev/fd</li></ul></div>
-          <button class="view-draft-btn" onclick="toggleDraft(this)">📝 View Full Post Draft ↓</button>
-          <div class="post-draft">
-            <div class="post-hero">
-              <div class="post-hero-label">🎨 Hero Image Prompt (Midjourney / DALL-E)</div>
-              <div class="post-hero-prompt">Kubernetes cluster architecture diagram with glowing nodes representing pods, services, ingress, and namespaces, floating in a dark space environment, connected by illuminated network paths, technical illustration, teal and blue palette</div>
-            </div>
-            <div class="post-tags"><span class="post-tag">#kubernetes</span><span class="post-tag">#cloud</span><span class="post-tag">#infrastructure</span><span class="post-tag">#k8s</span><span class="post-tag">#miro-templates</span><span class="post-tag">#platform-engineering</span></div>
-            <div class="post-meta-bar">⏱ 5 min read &nbsp;·&nbsp; 🔍 Keep Kubernetes architecture diagrams accurate and up-to-date with Miro — live annotations, team collaboration, and always-current cluster topology.</div>
-            <div class="post-body">
-<p>Kubernetes documentation has a half-life measured in sprint cycles. You update the architecture diagram, merge the PR, and by the time the next on-call rotation starts, three new services have been added, a namespace was restructured, and the HPA configs everyone agreed on last quarter have been quietly changed. The diagram in your wiki is now a liability, not an asset.</p>
-
-<h2>Why Static K8s Docs Always Go Stale</h2>
-<p>The root cause is a mismatch between how Kubernetes moves and how documentation tools work. Wikis and Confluence are document stores — they're great for stable reference material, terrible for representing infrastructure that changes daily. When the cost of updating a diagram is high (find the tool, open the file, re-export, re-upload, update the link), people stop updating it. That's not a discipline problem; it's a tooling problem.</p>
-<p>Additionally, K8s architecture involves multiple stakeholder perspectives simultaneously: cluster topology matters to SREs, service communication maps matter to backend engineers, and resource quota summaries matter to platform teams. No single static diagram serves all three audiences.</p>
-
-<h2>The Miro Framework: Living K8s Architecture in 4 Layers</h2>
-<ol>
-  <li><strong>Layer 1 — Cluster topology.</strong> One frame per cluster (production, staging, dev). Show namespaces as swim lanes, node groups as colored regions. Sticky notes carry current node counts and instance types.</li>
-  <li><strong>Layer 2 — Service communication map.</strong> Draw your services, their ports, and the protocols between them. Color edges by traffic type: internal gRPC, external HTTP, async event streams. Link each service to its Helm chart.</li>
-  <li><strong>Layer 3 — HPA and resource configs.</strong> A simple table frame per namespace: service name, CPU request/limit, memory request/limit, current HPA min/max. Update it in the Miro board, then copy to your YAML. One source of truth.</li>
-  <li><strong>Layer 4 — On-call annotations.</strong> During incidents, on-call engineers drop timestamped sticky notes directly on the affected component. After the post-mortem, those notes become permanent annotations — institutional memory baked into the diagram.</li>
-</ol>
-
-<div class="image-callout">
-  <strong>🎨 Mid-Post Image Suggestion</strong><br>
-  <em>AI prompt:</em> "Kubernetes namespace swim lane layout showing pods, services, ingress controllers and config maps as glowing icons, dark terminal background with teal highlights, real-time annotation sticky notes overlaid on affected components"
-</div>
-
-<h2>Team Adoption: The Friday Update Ritual</h2>
-<p>The platform teams who stick with this approach all share one habit: a recurring 15-minute calendar block every Friday afternoon titled "Update the K8s board." It's not a meeting — it's a solo ritual. The engineer who touched the cluster that week spends 15 minutes reflecting changes in Miro. After three sprints, the board becomes the team's most-visited resource, displacing the wiki entirely.</p>
-<p>Pair this with a Miro board link in your runbook template, and every incident starts with a visual overview of the affected system — not a frantic search for documentation that may or may not be accurate.</p>
-<p>Platform teams spend too much time answering "how does our infrastructure work?" questions. <em>Grab the Kubernetes Architecture Template and let the diagram answer for you.</em></p>
-</div>
-            <button class="copy-draft-btn" onclick="copyDraft(this)">📋 Copy Draft to Clipboard</button>
-          </div>
-        </div>
-        <div class="rec-card">
           <div class="rec-num">#5</div>
           <div class="rec-topic">🔐 Security</div>
           <div class="rec-title">Collaborative Threat Modeling on Miro: A Developer&#x27;s Guide</div>
@@ -404,7 +404,7 @@
             <span class="rec-format">📄 Workshop Guide + Template</span>
             <span class="rec-cta">Run your first threat model session →</span>
           </div>
-          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>Security Update Regarding HashiCorp CI Systems</li><li>Ask HN: Were you notified by DoorDash about its 274M-account data breach?</li></ul></div>
+          <div class="inspired"><strong>Inspired by trending:</strong><ul><li>Ask HN: Were you notified by DoorDash about its 274M-account data breach?</li><li>My Security Header Kept Disappearing. My CDN Was Replacing It.</li></ul></div>
           <button class="view-draft-btn" onclick="toggleDraft(this)">📝 View Full Post Draft ↓</button>
           <div class="post-draft">
             <div class="post-hero">
@@ -535,60 +535,56 @@
   <div class="topics-grid">
     
         <div class="topic-card">
-          <div class="topic-header">🤖 AI / ML <span class="count">204</span></div>
+          <div class="topic-header">🤖 AI / ML <span class="count">199</span></div>
           
             <div class="article-item">
               <a href="https://github.com/HKUDS/Game-Anything" target="_blank">HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 3639</span> 2026-12-06</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 4510</span> 2026-12-06</div>
+            </div>
+            <div class="article-item">
+              <a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank">RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.</a>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 3277</span> 2026-12-08</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/xikhar/pixelcore" target="_blank">xikhar/pixelcore — An Agent Skill for making pixel art games and animations</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1996</span> 2026-12-04</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 2235</span> 2026-12-04</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/sai2fast/zword" target="_blank">sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1364</span> 2026-12-07</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1768</span> 2026-12-07</div>
             </div>
             <div class="article-item">
-              <a href="https://github.com/datawhalechina/how-agentic" target="_blank">datawhalechina/how-agentic — 📚 《从零开始设计智能体》</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1205</span> 2026-12-04</div>
-            </div>
-            <div class="article-item">
-              <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank">EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1029</span> 2026-12-03</div>
+              <a href="https://github.com/liebridunin1973/meshmuse" target="_blank">liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y</a>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1407</span> 2026-12-07</div>
             </div>
         </div>
         <div class="topic-card">
-          <div class="topic-header">🔧 Engineering <span class="count">63</span></div>
+          <div class="topic-header">🔧 Engineering <span class="count">61</span></div>
           
             <div class="article-item">
               <a href="https://github.com/larpcity/larp" target="_blank">larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 12294</span> 2026-12-05</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 13839</span> 2026-12-05</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank">MiniMax-AI/MFlashKV</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 2421</span> 2026-12-05</div>
-            </div>
-            <div class="article-item">
-              <a href="https://github.com/google-deepmind/formal-papers" target="_blank">google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1420</span> 2026-12-04</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 2623</span> 2026-12-05</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/Covex-Code/covex-neuron" target="_blank">Covex-Code/covex-neuron</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1259</span> 2026-12-05</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 2383</span> 2026-12-05</div>
+            </div>
+            <div class="article-item">
+              <a href="https://github.com/google-deepmind/formal-papers" target="_blank">google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</a>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1457</span> 2026-12-04</div>
             </div>
             <div class="article-item">
               <a href="https://news.ycombinator.com/item?id=50798828" target="_blank">Thank You HN: Six Years of Mathematics</a>
-              <div class="meta">🟠 Ask HN <span class="badge">⬆ 1254</span> Dec 07</div>
+              <div class="meta">🟠 Ask HN <span class="badge">⬆ 1273</span> Dec 07</div>
             </div>
         </div>
         <div class="topic-card">
-          <div class="topic-header">🌐 Web / Frontend <span class="count">23</span></div>
+          <div class="topic-header">🌐 Web / Frontend <span class="count">27</span></div>
           
-            <div class="article-item">
-              <a href="https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/" target="_blank">These are the gifts developers will actually want</a>
-              <div class="meta">🔵 GitHub Blog  Tue, 24 No</div>
-            </div>
             <div class="article-item">
               <a href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/" target="_blank">Meta Is Contributing Velox to the Linux Foundation</a>
               <div class="meta">🔵 Engineering at Meta  Mon, 07 De</div>
@@ -598,12 +594,40 @@
               <div class="meta">🔵 Engineering at Meta  Fri, 13 No</div>
             </div>
             <div class="article-item">
+              <a href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/" target="_blank">Meet Maturing Design Systems, A Brand-New Smashing Book</a>
+              <div class="meta">🔵 Smashing Magazine  Wed, 09 De</div>
+            </div>
+            <div class="article-item">
               <a href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/" target="_blank">Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes</a>
               <div class="meta">🔵 Smashing Magazine  Tue, 01 De</div>
             </div>
             <div class="article-item">
-              <a href="https://refactoringenglish.com/blog/tech-stack-first-book/" target="_blank">The Tech Stack for My First Book</a>
-              <div class="meta">🔵 Lobste.rs  Mon, 07 De</div>
+              <a href="https://elm-lang.org/news/proofs-for-free" target="_blank">Proofs for free</a>
+              <div class="meta">🔵 Lobste.rs  Wed, 09 De</div>
+            </div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-header">☁️ Cloud / Infra <span class="count">19</span></div>
+          
+            <div class="article-item">
+              <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844" target="_blank">HashiCorp has identified unauthorized access to HCP Terraform</a>
+              <div class="meta">🟠 Hacker News <span class="badge">⬆ 158</span> Dec 09</div>
+            </div>
+            <div class="article-item">
+              <a href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/" target="_blank">Solving the K8s-1M Problem</a>
+              <div class="meta">🟠 Hacker News <span class="badge">⬆ 50</span> Dec 08</div>
+            </div>
+            <div class="article-item">
+              <a href="https://cloud.hemmingway.io/" target="_blank">Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench</a>
+              <div class="meta">🟠 Show HN <span class="badge">⬆ 14</span> Dec 09</div>
+            </div>
+            <div class="article-item">
+              <a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/" target="_blank">Bringing consent-aware real user monitoring to Cloudflare Zaraz</a>
+              <div class="meta">🔵 Cloudflare Blog  Wed, 09 De</div>
+            </div>
+            <div class="article-item">
+              <a href="https://blog.cloudflare.com/freedom-on-the-net/" target="_blank">Why Cloudflare supports Freedom House&#x27;s Freedom on the Net</a>
+              <div class="meta">🔵 Cloudflare Blog  Wed, 09 De</div>
             </div>
         </div>
         <div class="topic-card">
@@ -611,71 +635,47 @@
           
             <div class="article-item">
               <a href="https://github.com/RX-003/g1-multiline-research" target="_blank">RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1190</span> 2026-12-03</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1248</span> 2026-12-03</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/nvdriver/nvdriver-windows" target="_blank">nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming bui</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 946</span> 2026-12-03</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1052</span> 2026-12-03</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/Aditya1404Sal/wasmdroid" target="_blank">Aditya1404Sal/wasmdroid — 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No instal</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 677</span> 2026-12-06</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 863</span> 2026-12-06</div>
             </div>
             <div class="article-item">
-              <a href="https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l" target="_blank">I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕</a>
-              <div class="meta">🟣 dev.to <span class="badge">⬆ 83</span> 2026-12-08</div>
+              <a href="https://github.com/google/anneal" target="_blank">Anneal – Formal verification for Rust programs in Lean 4</a>
+              <div class="meta">🟠 Hacker News <span class="badge">⬆ 696</span> Dec 09</div>
             </div>
             <div class="article-item">
-              <a href="https://news.ycombinator.com/item?id=50779728" target="_blank">Show HN: Agora – The Project Explorer (2.5D/3D Civ style)</a>
-              <div class="meta">🟠 Hacker News <span class="badge">⬆ 18</span> Dec 06</div>
+              <a href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" target="_blank">The Intel 8087 chip: logarithm algorithms</a>
+              <div class="meta">🟠 Hacker News <span class="badge">⬆ 153</span> Dec 09</div>
             </div>
         </div>
         <div class="topic-card">
-          <div class="topic-header">☁️ Cloud / Infra <span class="count">14</span></div>
+          <div class="topic-header">🔐 Security <span class="count">12</span></div>
           
-            <div class="article-item">
-              <a href="https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/" target="_blank">Every infra tool eventually hosts a Minecraft server</a>
-              <div class="meta">🟠 Hacker News <span class="badge">⬆ 64</span> Dec 08</div>
-            </div>
-            <div class="article-item">
-              <a href="https://dev.to/puritanic/hashing-an-open-file-in-rust-without-devfd-2kjp" target="_blank">Hashing an open file in Rust without /dev/fd</a>
-              <div class="meta">🟣 dev.to <span class="badge">⬆ 6</span> 2026-12-06</div>
-            </div>
-            <div class="article-item">
-              <a href="https://cloud.hemmingway.io/" target="_blank">Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench</a>
-              <div class="meta">🟠 Show HN <span class="badge">⬆ 3</span> Dec 09</div>
-            </div>
-            <div class="article-item">
-              <a href="https://blog.cloudflare.com/ai-discovery/" target="_blank">Making sites using Cloudflare easier to find</a>
-              <div class="meta">🔵 Cloudflare Blog  Tue, 08 De</div>
-            </div>
-            <div class="article-item">
-              <a href="https://blog.cloudflare.com/probing-dns-at-cloudflare/" target="_blank">Probing DNS at Cloudflare</a>
-              <div class="meta">🔵 Cloudflare Blog  Mon, 23 No</div>
-            </div>
-        </div>
-        <div class="topic-card">
-          <div class="topic-header">🔐 Security <span class="count">11</span></div>
-          
-            <div class="article-item">
-              <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank">Security Update Regarding HashiCorp CI Systems</a>
-              <div class="meta">🟠 Hacker News <span class="badge">⬆ 758</span> Dec 08</div>
-            </div>
             <div class="article-item">
               <a href="https://news.ycombinator.com/item?id=50795410" target="_blank">Ask HN: Were you notified by DoorDash about its 274M-account data breach?</a>
-              <div class="meta">🟠 Ask HN <span class="badge">⬆ 582</span> Dec 07</div>
-            </div>
-            <div class="article-item">
-              <a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ" target="_blank">A.I. may threaten vital tool for digital security, NSA fears</a>
-              <div class="meta">🟠 Hacker News <span class="badge">⬆ 42</span> Dec 08</div>
+              <div class="meta">🟠 Ask HN <span class="badge">⬆ 590</span> Dec 07</div>
             </div>
             <div class="article-item">
               <a href="https://dev.to/elliot_brenya/my-security-header-kept-disappearing-my-cdn-was-replacing-it-4e5a" target="_blank">My Security Header Kept Disappearing. My CDN Was Replacing It.</a>
-              <div class="meta">🟣 dev.to <span class="badge">⬆ 11</span> 2026-12-07</div>
+              <div class="meta">🟣 dev.to <span class="badge">⬆ 13</span> 2026-12-07</div>
+            </div>
+            <div class="article-item">
+              <a href="https://news.ycombinator.com/item?id=50826155" target="_blank">Ask HN: Is there is any open source Hacker News alternative?</a>
+              <div class="meta">🟠 Ask HN <span class="badge">⬆ 8</span> Dec 09</div>
             </div>
             <div class="article-item">
               <a href="https://dev.to/axrisi/linux-kernel-cve-2026-143532-who-can-hijack-a-tcp-port-and-how-to-fix-it-55k9" target="_blank">Linux kernel CVE-2026-143532: who can hijack a TCP port, and how to fix it</a>
-              <div class="meta">🟣 dev.to  2026-12-08</div>
+              <div class="meta">🟣 dev.to <span class="badge">⬆ 5</span> 2026-12-08</div>
+            </div>
+            <div class="article-item">
+              <a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" target="_blank">12 years of the GitHub Security Bug Bounty program</a>
+              <div class="meta">🔵 GitHub Blog  Wed, 09 De</div>
             </div>
         </div>
         <div class="topic-card">
@@ -683,15 +683,15 @@
           
             <div class="article-item">
               <a href="https://github.com/QwinkleTee/fastsh" target="_blank">QwinkleTee/fastsh — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 901</span> 2026-12-06</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1517</span> 2026-12-06</div>
             </div>
             <div class="article-item">
               <a href="https://github.com/vercel-labs/tui" target="_blank">vercel-labs/tui — Fast terminal apps in TypeScript, compiled to native</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 686</span> 2026-12-05</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 714</span> 2026-12-05</div>
             </div>
             <div class="article-item">
-              <a href="https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94" target="_blank">I swapped nginx for Caddy and lost my access log without noticing</a>
-              <div class="meta">🟣 dev.to <span class="badge">⬆ 71</span> 2026-12-06</div>
+              <a href="https://swiftplot.dev/" target="_blank">Show HN: Swiftplot – canvas charts that stay fast at a million points</a>
+              <div class="meta">🟠 Show HN <span class="badge">⬆ 6</span> Dec 09</div>
             </div>
             <div class="article-item">
               <a href="https://technop.org/blog/tpde/" target="_blank">Making rustc faster with TPDE</a>
@@ -699,15 +699,19 @@
             </div>
         </div>
         <div class="topic-card">
-          <div class="topic-header">📱 Mobile <span class="count">2</span></div>
+          <div class="topic-header">📱 Mobile <span class="count">3</span></div>
           
             <div class="article-item">
               <a href="https://github.com/atomsprout/vphone-windows" target="_blank">atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</a>
-              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1309</span> 2026-12-06</div>
+              <div class="meta">⚫ GitHub Trending <span class="badge">⬆ 1525</span> 2026-12-06</div>
             </div>
             <div class="article-item">
               <a href="https://shahidhussain.com/projects/platen-reader/" target="_blank">Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac</a>
-              <div class="meta">🟠 Show HN <span class="badge">⬆ 44</span> Dec 02</div>
+              <div class="meta">🟠 Show HN <span class="badge">⬆ 50</span> Dec 02</div>
+            </div>
+            <div class="article-item">
+              <a href="https://github.com/Shimku/OSoniPodNano" target="_blank">Show HN: Android running on an iPod Nano 7th gen</a>
+              <div class="meta">🟠 Show HN <span class="badge">⬆ 3</span> Dec 09</div>
             </div>
         </div>
   </div>
@@ -722,7 +726,7 @@
           <td class="rank">1</td>
           <td><a href="https://github.com/larpcity/larp" target="_blank">larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">12294</td>
+          <td class="score">13839</td>
           <td>🔧 Engineering</td>
           <td>2026-12-05</td>
         </tr>
@@ -730,153 +734,153 @@
           <td class="rank">2</td>
           <td><a href="https://github.com/HKUDS/Game-Anything" target="_blank">HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">3639</td>
+          <td class="score">4510</td>
           <td>🤖 AI / ML</td>
           <td>2026-12-06</td>
         </tr>
         <tr>
           <td class="rank">3</td>
-          <td><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank">MiniMax-AI/MFlashKV</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">2421</td>
-          <td>🔧 Engineering</td>
-          <td>2026-12-05</td>
-        </tr>
-        <tr>
-          <td class="rank">4</td>
-          <td><a href="https://github.com/xikhar/pixelcore" target="_blank">xikhar/pixelcore — An Agent Skill for making pixel art games and animations</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1996</td>
-          <td>🤖 AI / ML</td>
-          <td>2026-12-04</td>
-        </tr>
-        <tr>
-          <td class="rank">5</td>
-          <td><a href="https://github.com/google-deepmind/formal-papers" target="_blank">google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1420</td>
-          <td>🔧 Engineering</td>
-          <td>2026-12-04</td>
-        </tr>
-        <tr>
-          <td class="rank">6</td>
-          <td><a href="https://github.com/sai2fast/zword" target="_blank">sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1364</td>
-          <td>🤖 AI / ML</td>
-          <td>2026-12-07</td>
-        </tr>
-        <tr>
-          <td class="rank">7</td>
-          <td><a href="https://github.com/atomsprout/vphone-windows" target="_blank">atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1309</td>
-          <td>📱 Mobile</td>
-          <td>2026-12-06</td>
-        </tr>
-        <tr>
-          <td class="rank">8</td>
-          <td><a href="https://github.com/Covex-Code/covex-neuron" target="_blank">Covex-Code/covex-neuron</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1259</td>
-          <td>🔧 Engineering</td>
-          <td>2026-12-05</td>
-        </tr>
-        <tr>
-          <td class="rank">9</td>
-          <td><a href="https://news.ycombinator.com/item?id=50798828" target="_blank">Thank You HN: Six Years of Mathematics</a></td>
-          <td><span class="source-badge">🟠 Ask HN</span></td>
-          <td class="score">1254</td>
-          <td>🔧 Engineering</td>
-          <td>Dec 07</td>
-        </tr>
-        <tr>
-          <td class="rank">10</td>
-          <td><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank">MiniMax-AI/MiniMax-M4</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1231</td>
-          <td>🔧 Engineering</td>
-          <td>2026-12-03</td>
-        </tr>
-        <tr>
-          <td class="rank">11</td>
-          <td><a href="https://github.com/datawhalechina/how-agentic" target="_blank">datawhalechina/how-agentic — 📚 《从零开始设计智能体》</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1205</td>
-          <td>🤖 AI / ML</td>
-          <td>2026-12-04</td>
-        </tr>
-        <tr>
-          <td class="rank">12</td>
-          <td><a href="https://github.com/RX-003/g1-multiline-research" target="_blank">RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1190</td>
-          <td>🦀 Languages</td>
-          <td>2026-12-03</td>
-        </tr>
-        <tr>
-          <td class="rank">13</td>
-          <td><a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank">EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1029</td>
-          <td>🤖 AI / ML</td>
-          <td>2026-12-03</td>
-        </tr>
-        <tr>
-          <td class="rank">14</td>
           <td><a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank">RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">1018</td>
+          <td class="score">3277</td>
           <td>🤖 AI / ML</td>
           <td>2026-12-08</td>
         </tr>
         <tr>
-          <td class="rank">15</td>
-          <td><a href="https://news.ycombinator.com/item?id=50797973" target="_blank">Ask HN: Is learning a waste of time?</a></td>
+          <td class="rank">4</td>
+          <td><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank">MiniMax-AI/MFlashKV</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">2623</td>
+          <td>🔧 Engineering</td>
+          <td>2026-12-05</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td><a href="https://github.com/Covex-Code/covex-neuron" target="_blank">Covex-Code/covex-neuron</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">2383</td>
+          <td>🔧 Engineering</td>
+          <td>2026-12-05</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td><a href="https://github.com/xikhar/pixelcore" target="_blank">xikhar/pixelcore — An Agent Skill for making pixel art games and animations</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">2235</td>
+          <td>🤖 AI / ML</td>
+          <td>2026-12-04</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td><a href="https://github.com/sai2fast/zword" target="_blank">sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1768</td>
+          <td>🤖 AI / ML</td>
+          <td>2026-12-07</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td><a href="https://github.com/atomsprout/vphone-windows" target="_blank">atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1525</td>
+          <td>📱 Mobile</td>
+          <td>2026-12-06</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td><a href="https://github.com/QwinkleTee/fastsh" target="_blank">QwinkleTee/fastsh — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1517</td>
+          <td>⚡ Performance</td>
+          <td>2026-12-06</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td><a href="https://github.com/google-deepmind/formal-papers" target="_blank">google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1457</td>
+          <td>🔧 Engineering</td>
+          <td>2026-12-04</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td><a href="https://github.com/liebridunin1973/meshmuse" target="_blank">liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1407</td>
+          <td>🤖 AI / ML</td>
+          <td>2026-12-07</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td><a href="https://github.com/datawhalechina/how-agentic" target="_blank">datawhalechina/how-agentic — 📚 《从零开始设计智能体》</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1339</td>
+          <td>🤖 AI / ML</td>
+          <td>2026-12-04</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td><a href="https://news.ycombinator.com/item?id=50798828" target="_blank">Thank You HN: Six Years of Mathematics</a></td>
           <td><span class="source-badge">🟠 Ask HN</span></td>
-          <td class="score">966</td>
+          <td class="score">1273</td>
           <td>🔧 Engineering</td>
           <td>Dec 07</td>
         </tr>
         <tr>
-          <td class="rank">16</td>
-          <td><a href="https://github.com/nvdriver/nvdriver-windows" target="_blank">nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming bui</a></td>
+          <td class="rank">14</td>
+          <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank">Nano Banana 3</a></td>
+          <td><span class="source-badge">🟠 Hacker News</span></td>
+          <td class="score">1267</td>
+          <td>🔧 Engineering</td>
+          <td>Dec 08</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank">MiniMax-AI/MiniMax-M4</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">946</td>
+          <td class="score">1257</td>
+          <td>🔧 Engineering</td>
+          <td>2026-12-03</td>
+        </tr>
+        <tr>
+          <td class="rank">16</td>
+          <td><a href="https://github.com/RX-003/g1-multiline-research" target="_blank">RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1248</td>
           <td>🦀 Languages</td>
           <td>2026-12-03</td>
         </tr>
         <tr>
           <td class="rank">17</td>
-          <td><a href="https://github.com/DimitriFourny/vibeOS" target="_blank">DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</a></td>
+          <td><a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank">EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">909</td>
+          <td class="score">1138</td>
           <td>🤖 AI / ML</td>
-          <td>2026-12-04</td>
+          <td>2026-12-03</td>
         </tr>
         <tr>
           <td class="rank">18</td>
           <td><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank">shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.</a></td>
           <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">905</td>
+          <td class="score">1097</td>
           <td>🔧 Engineering</td>
           <td>2026-12-07</td>
         </tr>
         <tr>
           <td class="rank">19</td>
-          <td><a href="https://github.com/QwinkleTee/fastsh" target="_blank">QwinkleTee/fastsh — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</a></td>
-          <td><span class="source-badge">⚫ GitHub Trending</span></td>
-          <td class="score">901</td>
-          <td>⚡ Performance</td>
-          <td>2026-12-06</td>
+          <td><a href="https://news.ycombinator.com/item?id=50808749" target="_blank">Ask HN: I&#x27;m burned out</a></td>
+          <td><span class="source-badge">🟠 Ask HN</span></td>
+          <td class="score">1094</td>
+          <td>🔧 Engineering</td>
+          <td>Dec 08</td>
         </tr>
         <tr>
           <td class="rank">20</td>
-          <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank">Nano Banana 3</a></td>
-          <td><span class="source-badge">🟠 Hacker News</span></td>
-          <td class="score">888</td>
+          <td><a href="https://github.com/tiann/iDroid" target="_blank">tiann/iDroid</a></td>
+          <td><span class="source-badge">⚫ GitHub Trending</span></td>
+          <td class="score">1062</td>
           <td>🔧 Engineering</td>
-          <td>Dec 08</td>
+          <td>2026-12-09</td>
         </tr></tbody>
   </table>
 
@@ -884,139 +888,139 @@
   <div class="sources-section">
         <div class="source-row">
           <div class="source-label">dev.to</div>
-          <div class="bar-wrap"><div class="bar" style="width:100%">49</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:100%">53</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Hacker News</div>
-          <div class="bar-wrap"><div class="bar" style="width:61%">30</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:56%">30</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">GitHub Trending</div>
-          <div class="bar-wrap"><div class="bar" style="width:51%">25</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:47%">25</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Ask HN</div>
-          <div class="bar-wrap"><div class="bar" style="width:40%">20</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:37%">20</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Show HN</div>
-          <div class="bar-wrap"><div class="bar" style="width:40%">20</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:37%">20</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Stack Overflow Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">GitHub Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Cloudflare Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Netflix Tech Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Engineering at Meta</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Martin Fowler</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">ByteByteGo</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">InfoQ</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">The New Stack</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">DZone</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Smashing Magazine</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Lobste.rs</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Lobste.rs/programming</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Lobste.rs/security</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Lobste.rs/distributed</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">CSS-Tricks</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Shopify Engineering</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Slack Engineering</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">AWS Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">HashiCorp Blog</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Pragmatic Engineer</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">TLDR Newsletter</div>
-          <div class="bar-wrap"><div class="bar" style="width:16%">8</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:15%">8</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Spotify Engineering</div>
-          <div class="bar-wrap"><div class="bar" style="width:10%">5</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:9%">5</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">JavaScript Weekly</div>
-          <div class="bar-wrap"><div class="bar" style="width:8%">4</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:7%">4</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Node Weekly</div>
-          <div class="bar-wrap"><div class="bar" style="width:8%">4</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:7%">4</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Frontend Focus</div>
-          <div class="bar-wrap"><div class="bar" style="width:8%">4</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:7%">4</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">DB Weekly</div>
-          <div class="bar-wrap"><div class="bar" style="width:8%">4</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:7%">4</div></div>
         </div>
         <div class="source-row">
           <div class="source-label">Golang Weekly</div>
-          <div class="bar-wrap"><div class="bar" style="width:8%">4</div></div>
+          <div class="bar-wrap"><div class="bar" style="width:7%">4</div></div>
         </div></div>
 
 </main>
-<footer>Built with ❤️ at the hackathon · Eng Brand Machine · December 09, 2026 at 03:17</footer>
+<footer>Built with ❤️ at the hackathon · Eng Brand Machine · December 09, 2026 at 20:00</footer>
 
 <script>
 // ── Topic classifier (mirrors Python TOPIC_KEYWORDS) ──────────────────────
